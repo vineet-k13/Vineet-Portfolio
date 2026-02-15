@@ -16,7 +16,7 @@ export default function Contact() {
         </motion.h2>
 
         <p className="text-gray-400 mb-10">
-          I'm open to internships, collaborations, and backend-focused
+          I'm open to internships, collaborations, and backend / full stack-focused
           opportunities. Feel free to reach out.
         </p>
 
