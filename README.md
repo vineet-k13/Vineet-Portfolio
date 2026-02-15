@@ -1,16 +1,35 @@
-# React + Vite
+# Vineet Kashyap — Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive personal portfolio built using **React**, **Vite**, and **Tailwind CSS**, showcasing my **backend-focused full-stack projects**, technical skills, and contact information.
 
-Currently, two official plugins are available:
+**Live Site**: [https://vineetkashyap.vercel.app](https://vineetkashyap.vercel.app)  
+**Resume Download Available on Site**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Clean engineering-focused UI**
+- **Responsive design** (mobile-first)
+- **Smooth scrolling navigation**
+- **Subtle animations** using [Framer Motion](https://www.framer.com/motion/)
+- **Project showcase** with GitHub links
+- **Resume download support**
+- **Deployed on Vercel**
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+### Frontend
+
+- **React (Vite)**
+- **Tailwind CSS**
+- **Framer Motion**
+
+### Deployment
+
+- **Vercel**
+
+
+## License
+
+This project is open-source and available under the **MIT License**.
